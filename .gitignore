@@ -1,1 +1,41 @@
+# macOS
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.zed/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Obsidian vault state (if opened directly as a vault)
+.obsidian/
+.trash/
+
+# Dependencies and tooling
+node_modules/
+dist/
+dist-ssr/
+coverage/
+.vite/
+.cache/
+
+# Local environment
+.env
+.env.*
+!.env.example

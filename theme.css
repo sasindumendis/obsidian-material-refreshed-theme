@@ -323,7 +323,7 @@ body.theme-light {
   --interactive-hover: var(--mt-element-hover);
   --interactive-accent: var(--mt-accent);
   --interactive-accent-hover: var(--mt-accent-hover);
-  --interactive-accent-hsl: var(--mt-accent-hsl);
+  --interactive-accent-hsl: var(--mt-accent-h), var(--mt-accent-s), var(--mt-accent-l);
 
   /* Text */
   --text-normal: var(--mt-text);

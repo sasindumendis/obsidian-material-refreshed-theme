@@ -1,14 +1,8 @@
 Material Refreshed for Obsidian
 Copyright 2026 Sasindu Mendis
 
-This theme is an original Obsidian implementation inspired by:
+This theme is an original Obsidian implementation inspired by the classic
+Material Theme palette and syntax colors.
 
-- Material Theme (vsc-material-theme) by Mattia Astorino and Material Theme
-  contributors, licensed under the Apache License, Version 2.0.
-  https://github.com/material-theme/vsc-material-theme
-- Material Refreshed for Zed by Sasindu Mendis, licensed under the Apache
-  License, Version 2.0.
-  https://github.com/sasindumendis/zed-material-refreshed-theme
-
-No source code from those projects is included. Their palette, syntax colors,
-and design tokens were adapted for Obsidian.
+No source code from other themes is included. The palette, syntax colors, and
+design tokens were adapted for Obsidian.
