@@ -1,0 +1,9 @@
+{
+  "name": "Material Refreshed",
+  "version": "1.0.0",
+  "minAppVersion": "1.15.0",
+  "author": "Sasindu Mendis",
+  "authorUrl": "https://github.com/sasindumendis",
+  "description": "A Material Theme for Obsidian built on the Material Refreshed palette and Material Theme syntax colors.",
+  "isDesktopOnly": false
+}
